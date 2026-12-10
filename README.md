@@ -1,6 +1,6 @@
 ### ⚡ Work accounts ⚡
 
-🔸 [Polestar (old)](https://github.com/akuznetss)
+🔸 [Polestar (old)](https://github.com/akuznetss)\
 🔸 [Volvo (current)](https://github.com/AKUZNET1-volvo)
 
 ### ⚡ About me ⚡
